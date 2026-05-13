@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenPage AI | Tạo Landing Page Tự Động Trong 60s</title>
+    <meta name="description" content="GenPage AI - Biến Ý Tưởng Thành Landing Page Triệu Đô Trong 60 Giây. Ứng dụng tạo Landing Page siêu tốc bằng trí tuệ nhân tạo.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0066FF',
+                        'primary-hover': '#0052CC',
+                        secondary: '#A855F7',
+                        accent: '#22C55E',
+                        surface: '#18181b',
+                        'surface-light': '#27272a',
+                        background: '#09090b',
+                        border: '#3f3f46',
+                        text: '#f8fafc',
+                        'text-muted': '#94a3b8',
+                    },
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    },
+                    spacing: {
+                        section: '6rem',
+                        container: '1.5rem',
+                    },
+                    maxWidth: {
+                        container: '1200px',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style id="global-theme">
+        :root {
+            --color-primary: #0066FF;
+            --color-primary-hover: #0052CC;
+            --color-secondary: #A855F7;
+            --color-accent: #22C55E;
+            --color-background: #09090b;
+            --color-surface: #18181b;
+            --color-surface-light: #27272a;
+            --color-text: #f8fafc;
+            --color-text-muted: #94a3b8;
+            --color-border: #3f3f46;
+        }
+
+        body {
+            background-color: var(--color-background);
+            color: var(--color-text);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .glass-panel {
+            background: rgba(24, 24, 27, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(63, 63, 70, 0.5);
+        }
+
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(to right, var(--color-primary), var(--color-secondary));
+        }
+
+        @keyframes blob {
+            0% { transform: translate(-50%, -50%) scale(1); }
+            33% { transform: translate(-50%, -50%) scale(1.1); }
+            66% { transform: translate(-50%, -50%) scale(0.9); }
+            100% { transform: translate(-50%, -50%) scale(1); }
+        }
+        .animate-blob {
+            animation: blob 7s infinite alternate;
+        }
+        .animation-delay-2000 { animation-delay: 2s; }
+    </style>
+</head>
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <section id="announcement-bar" class="bg-accent text-surface py-2 relative z-[100] overflow-hidden">
+        <div class="max-w-container mx-auto px-container text-center">
+            <span class="font-bold">ƯU ĐÃI BETA: CHỈ CÒN <span id="spots-count" class="bg-surface text-accent px-2 py-0.5 rounded mx-1">10</span> SUẤT CUỐI CÙNG GIẢM 63%</span>
+            <a href="#pricing" class="hidden md:inline-block ml-4 border-b-2 border-surface">ĐĂNG KÝ NGAY &rarr;</a>
+        </div>
+    </section>
+
+    <!-- HEADER -->
+    <header id="header" class="fixed top-8 w-full z-50 transition-all duration-300">
+        <div class="max-w-container mx-auto px-container h-20 flex items-center justify-between glass-panel rounded-2xl mx-4 md:mx-auto">
+            <a href="#" class="flex items-center gap-2 font-bold text-xl uppercase tracking-tighter">
+                GenPage<span class="text-primary">AI</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#features" class="text-sm font-medium text-text-muted hover:text-white">Giải pháp</a>
+                <a href="#pricing" class="text-sm font-medium text-text-muted hover:text-white">Bảng giá</a>
+                <a href="#faq" class="text-sm font-medium text-text-muted hover:text-white">Hỏi đáp</a>
+            </nav>
+            <a href="#pricing" class="px-6 py-2.5 bg-primary text-white rounded-xl font-bold text-sm shadow-lg shadow-primary/30">Dùng thử ngay</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative pt-48 pb-24 overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-5xl h-full z-0 pointer-events-none opacity-40">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-primary rounded-full mix-blend-screen filter blur-[100px] animate-blob"></div>
+            <div class="absolute top-40 right-10 w-72 h-72 bg-secondary rounded-full mix-blend-screen filter blur-[100px] animate-blob animation-delay-2000"></div>
+        </div>
+        <div class="max-w-container mx-auto px-container relative z-10 text-center">
+            <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight">Biến Ý Tưởng Thành Landing Page Trong <span class="text-gradient">60 Giây</span></h1>
+            <p class="text-xl text-text-muted max-w-2xl mx-auto mb-10">Sở hữu hệ thống bán hàng tự động chuyên nghiệp nhờ sức mạnh AI. Không cần code, không cần designer.</p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#pricing" class="px-8 py-4 bg-accent text-surface font-black rounded-xl text-lg shadow-xl shadow-accent/20">BẮT ĐẦU NGAY - MIỄN PHÍ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="py-24 bg-surface-light/10 relative">
+        <div class="max-w-5xl mx-auto px-container">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="glass-panel p-8 rounded-3xl border-2 border-primary relative shadow-2xl">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-red-600 text-white font-bold px-6 py-2 rounded-full text-sm animate-bounce whitespace-nowrap">GIẢM 63% - DUY NHẤT HÔM NAY</div>
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold mb-2">Gói Pro Không Giới Hạn</h3>
+                        <div class="flex items-center justify-center gap-3 mb-2">
+                            <span class="text-2xl text-text-muted line-through">1.859.000đ</span>
+                            <span class="bg-red-500/20 text-red-400 px-2 py-1 rounded text-xs">-70%</span>
+                        </div>
+                        <div class="text-5xl font-black text-primary">688.000 <span class="text-lg">đ/năm</span></div>
+                    </div>
+
+                    <div id="form-container">
+                        <form id="pricing-form" class="space-y-4">
+                            <input type="text" name="name" required placeholder="Họ và tên" class="w-full px-4 py-3 bg-white/5 border border-border rounded-lg text-white outline-none focus:border-primary">
+                            <input type="email" name="email" required placeholder="Email" class="w-full px-4 py-3 bg-white/5 border border-border rounded-lg text-white outline-none focus:border-primary">
+                            <input type="tel" name="phone" required placeholder="Số điện thoại" class="w-full px-4 py-3 bg-white/5 border border-border rounded-lg text-white outline-none focus:border-primary">
+                            <button type="submit" class="w-full py-4 bg-accent text-surface font-black rounded-lg">ĐĂNG KÝ NHẬN ƯU ĐÃI</button>
+                        </form>
+                    </div>
+
+                    <div id="payment-step" class="hidden text-center animate-fade-in">
+                        <img src="https://api.vietqr.io/image/970436-0441000625424-3MbCFys.jpg?accountName=PHU%20QUOC%20NAM&amount=688000" class="w-64 h-64 mx-auto mb-6 bg-white p-2 rounded-xl">
+                        <div class="text-left bg-black/40 p-4 rounded-xl border border-border">
+                            <p class="text-sm">Chủ TK: <strong>PHU QUOC NAM</strong></p>
+                            <p class="text-sm">Số tiền: <strong>688.000đ</strong></p>
+                            <p class="text-xs mt-2 uppercase text-text-muted">Nội dung chuyển khoản:</p>
+                            <div class="bg-primary/20 p-2 rounded mt-1 font-mono font-bold text-primary flex justify-between">
+                                <span id="transfer-code">GENPAGE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-4xl font-black mb-6">Sức mạnh Marketing trong tầm tay</h2>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">✅ Tạo Landing Page không giới hạn</li>
+                        <li class="flex items-center gap-3">✅ Kết nối tên miền riêng miễn phí</li>
+                        <li class="flex items-center gap-3">✅ Tối ưu chuyển đổi tự động bằng AI</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STICKY BOTTOM BAR -->
+    <div id="sticky-bottom-bar" class="fixed bottom-0 left-0 w-full z-50 transform translate-y-full transition-transform duration-500">
+        <div class="max-w-container mx-auto px-4 pb-4">
+            <div class="glass-panel p-4 rounded-2xl flex items-center justify-between shadow-2xl border-primary/30">
+                <div>
+                    <div class="font-bold">Gói Pro: 688.000đ</div>
+                    <div class="text-[10px] text-red-400 font-bold uppercase">Ưu đãi còn 14:59:59</div>
+                </div>
+                <a href="#pricing" class="px-6 py-3 bg-accent text-surface font-black rounded-xl text-sm">ĐĂNG KÝ NGAY</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FLOATING CONTACT -->
+    <div class="fixed bottom-24 left-6 z-50 flex flex-col gap-2">
+        <a href="https://zalo.me/0913579509" class="bg-[#8eb22b] text-white px-4 py-2 rounded-full text-xs font-bold shadow-lg">Zalo: 0913.579.509</a>
+        <a href="tel:0984444564" class="bg-[#d11a59] text-white px-4 py-2 rounded-full text-xs font-bold shadow-lg">Hotline: 0984.444.564</a>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Header Scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.remove('top-8');
+                header.classList.add('top-0', 'rounded-none', 'mx-0');
+            } else {
+                header.classList.add('top-8');
+                header.classList.remove('top-0', 'rounded-none', 'mx-0');
+            }
+            
+            const sticky = document.getElementById('sticky-bottom-bar');
+            if (window.scrollY > 600) {
+                sticky.classList.remove('translate-y-full');
+            } else {
+                sticky.classList.add('translate-y-full');
+            }
+        });
+
+        // Form Logic
+        document.getElementById('pricing-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const phone = this.querySelector('[name="phone"]').value;
+            document.getElementById('transfer-code').innerText = 'GENPAGE ' + phone;
+            document.getElementById('form-container').classList.add('hidden');
+            document.getElementById('payment-step').classList.remove('hidden');
+        });
+
+        // Spots counter
+        let spots = 10;
+        setInterval(() => {
+            if (spots > 3) {
+                spots--;
+                document.getElementById('spots-count').innerText = spots;
+            }
+        }, 15000);
+    </script>
+</body>
+</html>
